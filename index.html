@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rishav | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <h1>Rishav</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <button id="themeToggle">🌙</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero fade-in">
+  <h2>Frontend Developer</h2>
+  <p>3rd Year Computer Science Student | Web Enthusiast | Portfolio Showcase</p>
+  <a href="#" class="btn">Download Resume</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="fade-in">
+  <h2>About Me</h2>
+  <p>
+    I am Rishav, a passionate 3rd-year Computer Science student with strong expertise in building modern and interactive web applications.
+    I specialize in <strong>HTML, CSS, JavaScript, React</strong> and focus on creating responsive, user-friendly, and professional interfaces.
+    I have hands-on experience with <strong>project management, localStorage handling, APIs, and front-end optimization</strong>.
+    My goal is to build apps that are not only functional but also deliver seamless user experiences.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="fade-in">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>React</span>
+    <span>Git</span>
+    <span>Python</span>
+    <span>API Integration</span>
+    <span>UI/UX Design</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="fade-in">
+  <h2>💻 My Projects</h2>
+  <div class="projects-grid">
+
+    <!-- Project 1 -->
+    <div class="project-card">
+      <div class="card-front"><h3>Bank Account Manager</h3></div>
+      <div class="card-back">
+        <p>Manage bank accounts with transactions, deposits, and withdrawals interface.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+        <a href="https://github.com/R-18116/bank-account" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <div class="card-front"><h3>BMI Calculator</h3></div>
+      <div class="card-back">
+        <p>Health calculator with BMI metrics, suggestions, and local history storage.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JS</p>
+        <a href="https://github.com/R-18116/BMI-calculator" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card">
+      <div class="card-front"><h3>Personal Manager</h3></div>
+      <div class="card-back">
+        <p>Track daily tasks, to-dos, and personal notes with CRUD operations.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JS</p>
+        <a href="https://github.com/R-18116/personal-manager" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="project-card">
+      <div class="card-front"><h3>Quiz App</h3></div>
+      <div class="card-back">
+        <p>Interactive quiz with categories, random questions, timer, and leaderboard.</p>
+        <p><strong>Tech:</strong> JavaScript</p>
+        <a href="https://github.com/R-18116/Quiz-app" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="project-card">
+      <div class="card-front"><h3>Square Fill</h3></div>
+      <div class="card-back">
+        <p>Fun logic game where users fill squares based on random numbers.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JS</p>
+        <a href="https://github.com/R-18116/Square-colour-fill" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 6 -->
+    <div class="project-card">
+      <div class="card-front"><h3>Square Moment</h3></div>
+      <div class="card-back">
+        <p>Dynamic number puzzle game with timed challenges and highlights.</p>
+        <p><strong>Tech:</strong> JavaScript</p>
+        <a href="https://github.com/R-18116/Square-Moments" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 7 -->
+    <div class="project-card">
+      <div class="card-front"><h3>Stopwatch</h3></div>
+      <div class="card-back">
+        <p>Advanced stopwatch with lap analytics, circular progress, and animations.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JS</p>
+        <a href="https://github.com/R-18116/stopwatch" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 8 -->
+    <div class="project-card">
+      <div class="card-front"><h3>Student Form</h3></div>
+      <div class="card-back">
+        <p>CRUD student management system with localStorage and smooth UI.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JS</p>
+        <a href="https://github.com/R-18116/student-form" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Project 9 -->
+    <div class="project-card">
+      <div class="card-front"><h3>Voting Machine</h3></div>
+      <div class="card-back">
+        <p>Smart voting system with winner animation, verification, and results chart.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JS</p>
+        <a href="https://github.com/R-18116/voting-machine" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="fade-in">
+  <h2>Contact Me</h2>
+
+  <form id="contactForm">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+
+  <p id="formMsg"></p>
+</section>
+
+<footer>
+  <p>© 2026 Rishav. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
